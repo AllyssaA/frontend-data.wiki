@@ -1,0 +1,1 @@
+Mijn dagelijks proces kan worden gelezen in mijn logboek. De afgelopen twee weken ben ik bezig geweest met het leren omgaan met de D3 library, hoe ik D3 kan toepassen op een gekozen API. In de introductie van dit vak leek het mij wel een uitdaging om met D3 te werken. 
